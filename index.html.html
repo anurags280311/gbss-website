@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GBSS Mayur Vihar Phase-3</title>
+
+<!-- Icons CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #0d1b2a;
+}
+
+/* Smooth fade + slide */
+@keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.reveal { opacity: 0; transform: translateY(25px); transition: 0.7s ease; }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+header {
+    background: linear-gradient(135deg, #0d1b2a, #1b263b);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 4px solid #d4af37;
+    animation: fadeSlide 1s ease forwards;
+}
+header h1 { margin-bottom: 5px; }
+
+/* Scrollable Navbar */
+nav {
+    background: #1b263b;
+    padding: 14px;
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    white-space: nowrap;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    border-bottom: 3px solid #d4af37;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+nav::-webkit-scrollbar { height: 6px; }
+nav::-webkit-scrollbar-thumb { background: #415a77; border-radius: 10px; }
+nav::-webkit-scrollbar-track { background: #1b263b; }
+
+nav a {
+    color: #e0e1dd;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.05);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+nav a:hover {
+    background: #d4af37;
+    color: white;
+}
+nav a:hover { color: #fff; }
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: white;
+    left: 0;
+    bottom: -3px;
+    transition: 0.3s;
+}
+nav a:hover::after { width: 100%; }
+
+.section {
+    padding: 45px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Card UI */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+    transition: 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    border: 1px solid #415a77;
+}
+
+/* Department Grid */
+.department-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Square Teacher Boxes */
+.teacher-box {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: 0.3s ease;
+    min-height: 170px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.teacher-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.18);
+    border: 1px solid #415a77;
+}
+.teacher-box i {
+    font-size: 30px;
+    margin-bottom: 8px;
+    color: #1b263b;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+    header h1 { font-size: 20px; }
+    nav a { font-size: 14px; }
+    .section { padding: 30px 15px; }
+}
+
+footer {
+    background: #0d1b2a;
+    color: #e0e1dd;
+    padding: 12px;
+    text-align: center;
+    margin-top: 30px;
+}
+    html {
+        scroll-behavior: smooth;
+    }
+</style>
+
+</head>
+<body>
+
+<header class="reveal">
+    <h1>GBSS Mayur Vihar Phase - 3</h1>
+    <p><em>"Education ignites transformation; teachers shape the flame."</em></p>
+</header>
+
+<nav class="reveal">
+    <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="#about"><i class="fa-solid fa-school"></i> About</a>
+    <a href="#departments"><i class="fa-solid fa-layer-group"></i> Departments</a>
+    <a href="#achievements"><i class="fa-solid fa-award"></i> Achievements</a>
+    <a href="#notice"><i class="fa-solid fa-bullhorn"></i> Notice</a>
+</nav>
+
+<div class="divider"></div>
+
+<div id="home" class="section reveal">
+    <div class="card">
+        <h2>Welcome to GBSS Mayur Vihar Phase - 3</h2>
+        <p>Our school is dedicated to providing quality education and fostering an environment where students grow academically and personally.</p>
+    </div>
+</div>
+
+<div id="about" class="section reveal">
+    <div class="card">
+        <h2>About Our School</h2>
+        <p>
+            Government Boys Senior Secondary School, Mayur Vihar Phase-3 is known for its calm, disciplined and learner-friendly environment.
+            The school ensures safe drinking water, well-equipped science and computer laboratories, a rich library, and interactive classrooms supported by KYAN projectors.
+            Students receive a mix of practical understanding, conceptual clarity and real-life application — something our dedicated teachers emphasize every single day.
+        </p>
+        <p>
+            Our teachers bring passion and sincerity into teaching. Their clarity, structured teaching style, and ability to explain even tough concepts in simple ways help students develop deep confidence.
+            Whether it’s a difficult formula, a science experiment, or language fluency — the staff always gives their best.
+        </p>
+    </div>
+</div>
+
+<div id="principal" class="section reveal">
+    <div class="card" style="border-left:4px solid #d4af37;">
+        <h2>Principal's Message</h2>
+        <p>
+            “Education is not just about classrooms; it's about shaping responsible, confident, and capable individuals.
+            GBSS Mayur Vihar Phase‑3 believes in holistic growth — academically, emotionally, and ethically.
+            I am proud of our teachers and students who work together every day to create a space filled with learning, curiosity and discipline.”
+        </p>
+    
+        <h2>Our Vision</h2>
+        <p>
+            To develop confident, disciplined, creative thinkers who are ready to face real-world challenges with knowledge, values, and leadership qualities.
+        </p>
+    
+</div>
+</div>
+
+
+</div>
+
+<div id="departments" class="section reveal">
+    <div class="card">
+        <h2><i class="fa-solid fa-layer-group"></i> Departments</h2>
+
+        <div class="department-grid">
+            <a href="#science" class="teacher-box"><i class="fa-solid fa-flask"></i><strong>Science</strong></a>
+            <a href="#maths" class="teacher-box"><i class="fa-solid fa-square-root-variable"></i><strong>Mathematics</strong></a>
+            <a href="#sanskrit" class="teacher-box"><i class="fa-solid fa-language"></i><strong>Sanskrit & Hindi</strong></a>
+            <a href="#sst" class="teacher-box"><i class="fa-solid fa-globe"></i><strong>Social Science</strong></a>
+            <a href="#english" class="teacher-box"><i class="fa-solid fa-book"></i><strong>English</strong></a>
+            <a href="#hindi" class="teacher-box"><i class="fa-solid fa-pen"></i><strong>Hindi</strong></a>
+            <a href="#it" class="teacher-box"><i class="fa-solid fa-computer"></i><strong>Information Technology</strong></a>
+        </div>
+    </div>
+</div>
+
+<!-- Individual Departments -->
+<div id="science" class="section reveal">
+    <div class="card" style="border: 2px solid black;">
+        <h3>Science Department</h3>
+        <div class="teacher-card"><i class="fa-solid fa-flask"></i><strong>Mr. Pawan Kr Sharma</strong><br>Qualification: TGT</div>
+    </div>
+</div>
+
+<div id="maths" class="section reveal">
+    <div class="card" style="border: 2px solid black;">
+        <h3>Mathematics Department</h3>
+        <div class="teacher-card"><i class="fa-solid fa-square-root-variable"></i><strong>Preeti Dedha Ma'am</strong><br>Qualification: TGT</div>
+        <div class="teacher-card"><i class="fa-solid fa-square-root-variable"></i><strong>Mr. Prem Singh</strong><br>Qualification: TGT</div>
+        <div class="teacher-card"><i class="fa-solid fa-square-root-variable"></i><strong>Md Safi</strong><br>Qualification: TGT</div>
+    </div>
+</div>
+
+<div id="sanskrit" class="section reveal">
+    <div class="card" style="border: 2px solid black;">
+        <h3>Sanskrit & Hindi Department</h3>
+        <div class="teacher-card"><i class="fa-solid fa-language"></i><strong>Mr. Arun Kumar</strong><br>Qualification: TGT<br>(Teacher via YouTube)</div>
+    </div>
+</div>
+
+<div id="sst" class="section reveal">
+    <div class="card" style="border: 2px solid black;">
+        <h3>Social Science Department</h3>
+        <div class="teacher-card"><i class="fa-solid fa-globe"></i><strong>Mr. Ashwani</strong><br>Qualification: TGT</div>
+        <div class="teacher-card"><i class="fa-solid fa-globe"></i><strong>Mr. Pankaj Rai</strong><br>Qualification: TGT</div>
+    </div>
+</div>
+
+<div id="english" class="section reveal">
+    <div class="card" style="border: 2px solid black;">
+        <h3>English Department</h3>
+        <div class="teacher-card"><i class="fa-solid fa-book"></i><strong>P.C Bisht</strong><br>Qualification: TGT</div>
+    </div>
+</div>
+
+<div id="hindi" class="section reveal">
+    <div class="card" style="border: 2px solid black;">
+        <h3>Hindi Department</h3>
+        <div class="teacher-card"><i class="fa-solid fa-pen"></i><strong>Mr. Ashok</strong><br>Qualification: TGT</div>
+    </div>
+</div>
+
+<div id="it" class="section reveal">
+    <div class="card" style="border: 2px solid black;">
+        <h3>Information Technology Department</h3>
+        <div class="teacher-card"><i class="fa-solid fa-computer"></i><strong>Mr. Manish</strong><br>Qualification: TGT</div>
+    </div>
+</div>
+
+<div id="achievements" class="section reveal">" class="section reveal">
+    <div class="card">
+        <h2><i class="fa-solid fa-trophy"></i> Achievements</h2>
+        <ul>
+            <li>NCC March Past – Runner Up</li>
+        </ul>
+    </div>
+</div>
+
+<div id="notice" class="section reveal">
+    <div class="card">
+        <h2><i class="fa-solid fa-bullhorn"></i> Notice Board</h2>
+        <ul>
+            <li>Pre-board starts from 11th December</li>
+        </ul>
+    </div>
+</div>
+
+<footer class="reveal">
+    <div style="display:flex;justify-content:space-around;flex-wrap:wrap;text-align:left;gap:40px;padding:20px;">
+        <div>
+            <h3>Quick Links</h3>
+            <p>Home</p>
+            <p>Departments</p>
+            <p>About</p>
+        </div>
+        <div>
+            <h3>Downloads</h3>
+            <p>TC Form</p>
+            <p>Notice File</p>
+            <p>School Forms</p>
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p>GBSS Mayur Vihar Phase 3</p>
+            <p>Delhi, India</p>
+        </div>
+    </div>
+    <p style="text-align:center;margin-top:20px;">© 2025 GBSS | Designed by Anurag</p>
+</footer>
+
+<script>
+// Smooth reveal animation
+function reveal() {
+    document.querySelectorAll('.reveal').forEach(el => {
+        let top = el.getBoundingClientRect().top;
+        if (top < window.innerHeight - 70) el.classList.add('active');
+    });
+}
+window.addEventListener('scroll', reveal);
+window.addEventListener('load', reveal);
+</script>
+
+</body>
+</html>
